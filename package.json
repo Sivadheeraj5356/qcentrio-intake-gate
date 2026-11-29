@@ -1,0 +1,1 @@
+{"name":"qcentrio-intake-gate","version":"0.1.0","private":true,"type":"module","scripts":{"test":"node server.mjs --test","start":"node server.mjs"},"dependencies":{"express":"5.1.0"}}
